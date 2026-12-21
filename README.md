@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/header-desk.svg" alt="NiQzen: Stream Deck plugins and streaming tools for Windows." width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-desk-still.webp" />
+    <img src="./assets/header-desk.webp" alt="NiQzen: Stream Deck plugins and streaming tools for Windows." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
