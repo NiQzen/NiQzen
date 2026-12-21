@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://niqzen.com"><img src="./assets/website.svg?v=1" alt="niqzen.com" height="40" /></a>
-  <a href="https://marketplace.elgato.com/@niqzen"><img src="./assets/marketplace.svg?v=1" alt="Elgato Marketplace" height="40" /></a>
+  <a href="https://niqzen.com"><img src="./assets/button-website.svg" alt="niqzen.com" height="46" /></a>&nbsp;&nbsp;
+  <a href="https://marketplace.elgato.com/@niqzen"><img src="./assets/button-marketplace.svg" alt="Elgato Marketplace" height="46" /></a>
 </p>
 
 ### Projects
